@@ -1,0 +1,2 @@
+# Chuỗi kết nối SQL Server (chỉnh Data Source nếu máy khác dùng tên instance khác, vd: .\SQLEXPRESS hoặc .)
+Data Source=.\NGUYENTANTHANG;Initial Catalog=QLRapChieuPhim;Integrated Security=True;TrustServerCertificate=True;Connect Timeout=3;
